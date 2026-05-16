@@ -1,0 +1,4 @@
+  CREATE_STREAM @0 {NAME:seq T:Transactions SCOPE:uvm_test_top.env.agent.sequencer STREAM:658}
+  CREATE_STREAM @0 {NAME:rst_seq T:Transactions SCOPE:uvm_test_top.env.agent.sequencer STREAM:664}
+  CREATE_STREAM @65 {NAME:dir_seq T:Transactions SCOPE:uvm_test_top.env.agent.sequencer STREAM:715}
+  CREATE_STREAM @1265 {NAME:rnd_seq T:Transactions SCOPE:uvm_test_top.env.agent.sequencer STREAM:1022}
